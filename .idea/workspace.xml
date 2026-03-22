@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6b0884ec-e9dd-47bf-af81-3f463867e05d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.bsp/sbt.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sbt.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/scala_compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build.sbt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/project/build.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/binary_search_704.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/find_minimum_in_rotated_sorted_array_153.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/find_peak_element_162.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/find_right_interval_436.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/first_bad_version_278.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/h_index_II_275.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/heaters_475.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/intersection_of_two_arrays_349.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/k_diff_pairs_in_an_array_532.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/longest_increasing_subsequence_300.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/missing_number_268.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/random_point_in_non_overlapping_rectangles_497.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/search_2d_matrix_74.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/search_a_2d_matrix_ii_240.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/search_in_rotated_sorted_array_33.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/search_in_rotated_sorted_array_ii_81.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/search_insert_position_35.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/single_element_in_a_sorted_array_540.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/sqrt_x_69.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/two_sum_ii_sorted_array_167.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/valid_perfect_square_367.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/IntegerBreak.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/count_numbers_with_unique_digits_357.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/different_ways_to_add_parentheses_241.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/generate_parentheses_22.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/guess_number_higher_or_lower_ii_375.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/integer_replacement_397.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/interleaving_string_97.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/jump_game_55.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/largest_divisible_subset_368.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/longest_palindrome_substring_5.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/maximal_square_221.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/super_ugly_number_313.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/ugly_number_ii_264.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/wiggle_subsequence_376.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/priorityqueue/kth_smallest_element_in_a_sorted_matrix_378.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/slidingwindow/minimum_size_subarray_sum_209.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/stack/one_three_two_pattern_456.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/find_duplicate_number_287.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/dynamicprogramming/EditDistance.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/CanPlaceFlowers.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/ContainerWithMostWater.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/FindDifferenceOfTwoArrays.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/FindPivotIndex.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/FindTheHighestAltitude.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/GreatestCommonDivisorOfStrings.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/IncreasingTripletSubsequence.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/IsSubsequence.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/KidsWithGreatestNumberOfCandies.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/LongestSubarrayOfOnesAfterDeletingOneElement.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MaxConsecutiveOnesIII.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MaxNumberOfKSumPairs.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MaximumAverageSubarrayI.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MaximumNumberOfVowelsInSubstring.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MergeStringsAlternately.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MoveZeroes.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/NumberOfRecentCalls.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/ProductOfArrayExceptSelf.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/RemovingStarsFromString.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/ReverseVowels.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/ReverseWordsInAString.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/StringCompression.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/UniqueNumberOfOccurences.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/linkedlists/ReverseLinkedList2.scala" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2rXrGQKj5AIdnOCz5PYAGL7DHSF" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="binarysearch" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.jump_game_55">
+    <configuration name="count_numbers_with_unique_digits_357" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="dynamicprogramming.count_numbers_with_unique_digits_357" />
+      <module name="leetcode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dynamicprogramming.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="guess_number_higher_or_lower_ii_375" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="dynamicprogramming.guess_number_higher_or_lower_ii_375" />
+      <module name="leetcode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dynamicprogramming.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="integer_replacement_397" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="dynamicprogramming.integer_replacement_397" />
+      <module name="leetcode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dynamicprogramming.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="jump_game_55" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="dynamicprogramming.jump_game_55" />
+      <module name="leetcode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dynamicprogramming.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="wiggle_subsequence_376" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="dynamicprogramming.wiggle_subsequence_376" />
+      <module name="leetcode" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dynamicprogramming.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.jump_game_55" />
+        <item itemvalue="Application.integer_replacement_397" />
+        <item itemvalue="Application.wiggle_subsequence_376" />
+        <item itemvalue="Application.guess_number_higher_or_lower_ii_375" />
+        <item itemvalue="Application.count_numbers_with_unique_digits_357" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6b0884ec-e9dd-47bf-af81-3f463867e05d" name="Changes" comment="" />
+      <created>1736716168125</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1736716168125</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.conf" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MoveZeroes.scala</url>
+          <line>8</line>
+          <option name="timeStamp" value="30" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MoveZeroes.scala</url>
+          <line>9</line>
+          <option name="timeStamp" value="31" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MoveZeroes.scala</url>
+          <line>10</line>
+          <option name="timeStamp" value="32" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MoveZeroes.scala</url>
+          <line>12</line>
+          <option name="timeStamp" value="33" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MoveZeroes.scala</url>
+          <line>13</line>
+          <option name="timeStamp" value="34" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MoveZeroes.scala</url>
+          <line>14</line>
+          <option name="timeStamp" value="35" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MoveZeroes.scala</url>
+          <line>15</line>
+          <option name="timeStamp" value="36" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MoveZeroes.scala</url>
+          <line>16</line>
+          <option name="timeStamp" value="38" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MoveZeroes.scala</url>
+          <line>18</line>
+          <option name="timeStamp" value="39" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/IncreasingTripletSubsequence.scala</url>
+          <line>18</line>
+          <option name="timeStamp" value="44" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/StringCompression.scala</url>
+          <line>37</line>
+          <option name="timeStamp" value="110" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/ReverseVowels.scala</url>
+          <line>13</line>
+          <option name="timeStamp" value="118" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/ReverseVowels.scala</url>
+          <line>14</line>
+          <option name="timeStamp" value="119" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MaximumNumberOfVowelsInSubstring.scala</url>
+          <line>26</line>
+          <option name="timeStamp" value="120" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MaximumNumberOfVowelsInSubstring.scala</url>
+          <line>24</line>
+          <option name="timeStamp" value="121" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MaximumNumberOfVowelsInSubstring.scala</url>
+          <line>25</line>
+          <option name="timeStamp" value="122" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MaximumNumberOfVowelsInSubstring.scala</url>
+          <line>27</line>
+          <option name="timeStamp" value="123" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/MaximumNumberOfVowelsInSubstring.scala</url>
+          <line>28</line>
+          <option name="timeStamp" value="124" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/LongestSubarrayOfOnesAfterDeletingOneElement.scala</url>
+          <line>13</line>
+          <option name="timeStamp" value="152" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/LongestSubarrayOfOnesAfterDeletingOneElement.scala</url>
+          <line>14</line>
+          <option name="timeStamp" value="154" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/LongestSubarrayOfOnesAfterDeletingOneElement.scala</url>
+          <line>15</line>
+          <option name="timeStamp" value="155" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/LongestSubarrayOfOnesAfterDeletingOneElement.scala</url>
+          <line>18</line>
+          <option name="timeStamp" value="156" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/LongestSubarrayOfOnesAfterDeletingOneElement.scala</url>
+          <line>19</line>
+          <option name="timeStamp" value="157" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/LongestSubarrayOfOnesAfterDeletingOneElement.scala</url>
+          <line>21</line>
+          <option name="timeStamp" value="158" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="scala-line">
+          <url>file://$PROJECT_DIR$/src/main/scala/leetcode75/LongestSubarrayOfOnesAfterDeletingOneElement.scala</url>
+          <line>22</line>
+          <option name="timeStamp" value="159" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/find_peak_element_162.java</url>
+          <line>25</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="206" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/find_peak_element_162.java</url>
+          <line>26</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="207" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/find_peak_element_162.java</url>
+          <line>27</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="208" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/find_peak_element_162.java</url>
+          <line>28</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="209" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/find_right_interval_436.java</url>
+          <line>9</line>
+          <option name="timeStamp" value="297" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/find_right_interval_436.java</url>
+          <line>10</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="298" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/find_right_interval_436.java</url>
+          <line>11</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="300" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/find_right_interval_436.java</url>
+          <line>12</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="301" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/heaters_475.java</url>
+          <line>33</line>
+          <option name="timeStamp" value="329" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/heaters_475.java</url>
+          <line>40</line>
+          <option name="timeStamp" value="340" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/single_element_in_a_sorted_array_540.java</url>
+          <line>19</line>
+          <option name="timeStamp" value="369" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/single_element_in_a_sorted_array_540.java</url>
+          <line>20</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="370" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/single_element_in_a_sorted_array_540.java</url>
+          <line>21</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="371" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/single_element_in_a_sorted_array_540.java</url>
+          <line>22</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="372" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/binarysearch/single_element_in_a_sorted_array_540.java</url>
+          <line>24</line>
+          <properties>
+            <option name="lambda-ordinal" value="-1" />
+          </properties>
+          <option name="timeStamp" value="373" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/dynamicprogramming/different_ways_to_add_parentheses_241.java</url>
+          <line>24</line>
+          <option name="timeStamp" value="435" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/dynamicprogramming/largest_divisible_subset_368.java</url>
+          <line>25</line>
+          <option name="timeStamp" value="481" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/dynamicprogramming/guess_number_higher_or_lower_ii_375.java</url>
+          <line>15</line>
+          <option name="timeStamp" value="500" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
