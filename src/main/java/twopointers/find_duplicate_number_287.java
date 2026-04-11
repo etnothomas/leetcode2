@@ -1,7 +1,5 @@
 package twopointers;
 
-import java.util.Objects;
-
 public class find_duplicate_number_287 {
 
     public static int detectCycle(int[] nums, int slow, int fast){

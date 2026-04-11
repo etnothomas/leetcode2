@@ -4,83 +4,35 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6b0884ec-e9dd-47bf-af81-3f463867e05d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.bsp/sbt.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/sbt.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/scala_compiler.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/build.sbt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/project/build.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/binary_search_704.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/find_minimum_in_rotated_sorted_array_153.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/find_peak_element_162.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/find_right_interval_436.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/first_bad_version_278.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/h_index_II_275.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/heaters_475.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/intersection_of_two_arrays_349.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/k_diff_pairs_in_an_array_532.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/longest_increasing_subsequence_300.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/missing_number_268.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/random_point_in_non_overlapping_rectangles_497.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/search_2d_matrix_74.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/search_a_2d_matrix_ii_240.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/search_in_rotated_sorted_array_33.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/search_in_rotated_sorted_array_ii_81.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/search_insert_position_35.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/single_element_in_a_sorted_array_540.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/sqrt_x_69.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/two_sum_ii_sorted_array_167.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/binarysearch/valid_perfect_square_367.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/IntegerBreak.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/count_numbers_with_unique_digits_357.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/different_ways_to_add_parentheses_241.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/generate_parentheses_22.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/guess_number_higher_or_lower_ii_375.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/integer_replacement_397.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/interleaving_string_97.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/jump_game_55.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/largest_divisible_subset_368.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/longest_palindrome_substring_5.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/maximal_square_221.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/super_ugly_number_313.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/ugly_number_ii_264.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dynamicprogramming/wiggle_subsequence_376.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/priorityqueue/kth_smallest_element_in_a_sorted_matrix_378.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/slidingwindow/minimum_size_subarray_sum_209.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/stack/one_three_two_pattern_456.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/find_duplicate_number_287.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/dynamicprogramming/EditDistance.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/CanPlaceFlowers.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/ContainerWithMostWater.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/FindDifferenceOfTwoArrays.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/FindPivotIndex.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/FindTheHighestAltitude.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/GreatestCommonDivisorOfStrings.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/IncreasingTripletSubsequence.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/IsSubsequence.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/KidsWithGreatestNumberOfCandies.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/LongestSubarrayOfOnesAfterDeletingOneElement.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MaxConsecutiveOnesIII.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MaxNumberOfKSumPairs.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MaximumAverageSubarrayI.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MaximumNumberOfVowelsInSubstring.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MergeStringsAlternately.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/MoveZeroes.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/NumberOfRecentCalls.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/ProductOfArrayExceptSelf.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/RemovingStarsFromString.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/ReverseVowels.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/ReverseWordsInAString.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/StringCompression.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/leetcode75/UniqueNumberOfOccurences.scala" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/scala/linkedlists/ReverseLinkedList2.scala" afterDir="false" />
+    <list default="true" id="6b0884ec-e9dd-47bf-af81-3f463867e05d" name="Changes" comment="adding more problems solved">
+      <change afterPath="$PROJECT_DIR$/src/main/java/prefixsum/carpooling_1094.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/prefixsum/contiguous_array_525.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/prefixsum/coorporate_flight_bookings_1109.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/prefixsum/largest_sum_of_averages_813.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/prefixsum/longest_well_performing_interval_1124.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/prefixsum/minimum_value_to_get_positive_step_by_step_sum_1413.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/prefixsum/product_of_array_except_self_238.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/prefixsum/random_pick_weight_528.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/prefixsum/shifting_letters_848.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/prefixsum/subarray_divisible_by_k_975.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/ListNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/circular_array_loop_457.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/compare_version_numbers_165.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/container_with_most_water_11.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/longest_uncommon_subsequence_ii_522.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/next_permutation_31.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/partition_list_86.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/remove_duplicates_from_sorted_array_ii_80.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/remove_duplicates_from_sorted_list_ii_82.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/remove_nth_node_from_end_of_list_19.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/rotate_list_61.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/sort_colors_75.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/three_sum_15.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/three_sum_closests_16.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/twopointers/two_sum_1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/binarysearch/search_in_rotated_sorted_array_33.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/binarysearch/search_in_rotated_sorted_array_33.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -114,29 +66,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "project.structure.last.edited": "SDKs",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.2"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="binarysearch" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.jump_game_55">
-    <configuration name="count_numbers_with_unique_digits_357" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="dynamicprogramming.count_numbers_with_unique_digits_357" />
+  <component name="RunManager" selected="Application.longest_uncommon_subsequence_ii_522">
+    <configuration name="circular_array_loop_457" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="twopointers.circular_array_loop_457" />
       <module name="leetcode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="dynamicprogramming.*" />
+          <option name="PATTERN" value="twopointers.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -144,12 +96,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="guess_number_higher_or_lower_ii_375" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="dynamicprogramming.guess_number_higher_or_lower_ii_375" />
+    <configuration name="compare_version_numbers_165" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="twopointers.compare_version_numbers_165" />
       <module name="leetcode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="dynamicprogramming.*" />
+          <option name="PATTERN" value="twopointers.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -157,12 +109,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="integer_replacement_397" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="dynamicprogramming.integer_replacement_397" />
+    <configuration name="longest_uncommon_subsequence_ii_522" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="twopointers.longest_uncommon_subsequence_ii_522" />
       <module name="leetcode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="dynamicprogramming.*" />
+          <option name="PATTERN" value="twopointers.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -170,12 +122,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="jump_game_55" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="dynamicprogramming.jump_game_55" />
+    <configuration name="partition_list_86" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="twopointers.partition_list_86" />
       <module name="leetcode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="dynamicprogramming.*" />
+          <option name="PATTERN" value="twopointers.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -183,12 +135,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="wiggle_subsequence_376" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="dynamicprogramming.wiggle_subsequence_376" />
+    <configuration name="remove_duplicates_from_sorted_list_ii_82" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="twopointers.remove_duplicates_from_sorted_list_ii_82" />
       <module name="leetcode" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="dynamicprogramming.*" />
+          <option name="PATTERN" value="twopointers.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -198,11 +150,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.jump_game_55" />
-        <item itemvalue="Application.integer_replacement_397" />
-        <item itemvalue="Application.wiggle_subsequence_376" />
-        <item itemvalue="Application.guess_number_higher_or_lower_ii_375" />
-        <item itemvalue="Application.count_numbers_with_unique_digits_357" />
+        <item itemvalue="Application.longest_uncommon_subsequence_ii_522" />
+        <item itemvalue="Application.circular_array_loop_457" />
+        <item itemvalue="Application.compare_version_numbers_165" />
+        <item itemvalue="Application.partition_list_86" />
+        <item itemvalue="Application.remove_duplicates_from_sorted_list_ii_82" />
       </list>
     </recent_temporary>
   </component>
@@ -215,10 +167,34 @@
       <option name="presentableId" value="Default" />
       <updated>1736716168125</updated>
     </task>
+    <task id="LOCAL-00001" summary="adding more problems solved">
+      <option name="closed" value="true" />
+      <created>1774216634217</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1774216634217</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="UnknownFeatures">
     <option featureType="com.intellij.fileTypeFactory" implementationName="*.conf" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="adding more problems solved" />
+    <option name="LAST_COMMIT_MESSAGE" value="adding more problems solved" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -470,6 +446,146 @@
           <url>file://$PROJECT_DIR$/src/main/java/dynamicprogramming/guess_number_higher_or_lower_ii_375.java</url>
           <line>15</line>
           <option name="timeStamp" value="500" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/prefixsum/product_of_array_except_self_238.java</url>
+          <line>34</line>
+          <option name="timeStamp" value="504" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/prefixsum/largest_sum_of_averages_813.java</url>
+          <line>40</line>
+          <option name="timeStamp" value="525" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/prefixsum/shifting_letters_848.java</url>
+          <line>36</line>
+          <option name="timeStamp" value="527" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/prefixsum/shifting_letters_848.java</url>
+          <line>27</line>
+          <option name="timeStamp" value="528" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/prefixsum/shifting_letters_848.java</url>
+          <line>31</line>
+          <option name="timeStamp" value="529" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/prefixsum/coorporate_flight_bookings_1109.java</url>
+          <line>24</line>
+          <option name="timeStamp" value="531" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/prefixsum/coorporate_flight_bookings_1109.java</url>
+          <line>21</line>
+          <option name="timeStamp" value="532" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/prefixsum/coorporate_flight_bookings_1109.java</url>
+          <line>20</line>
+          <option name="timeStamp" value="533" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/prefixsum/coorporate_flight_bookings_1109.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="534" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/prefixsum/subarray_divisible_by_k_975.java</url>
+          <line>17</line>
+          <option name="timeStamp" value="538" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/three_sum_closests_16.java</url>
+          <line>18</line>
+          <option name="timeStamp" value="547" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/three_sum_closests_16.java</url>
+          <line>17</line>
+          <option name="timeStamp" value="548" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/remove_nth_node_from_end_of_list_19.java</url>
+          <line>21</line>
+          <option name="timeStamp" value="552" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/remove_nth_node_from_end_of_list_19.java</url>
+          <line>26</line>
+          <option name="timeStamp" value="553" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/remove_nth_node_from_end_of_list_19.java</url>
+          <line>27</line>
+          <option name="timeStamp" value="554" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/next_permutation_31.java</url>
+          <line>28</line>
+          <option name="timeStamp" value="555" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/rotate_list_61.java</url>
+          <line>28</line>
+          <option name="timeStamp" value="557" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/rotate_list_61.java</url>
+          <line>22</line>
+          <option name="timeStamp" value="561" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/remove_duplicates_from_sorted_list_ii_82.java</url>
+          <line>22</line>
+          <option name="timeStamp" value="574" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/circular_array_loop_457.java</url>
+          <line>15</line>
+          <option name="timeStamp" value="589" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/circular_array_loop_457.java</url>
+          <line>16</line>
+          <option name="timeStamp" value="591" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/circular_array_loop_457.java</url>
+          <line>18</line>
+          <option name="timeStamp" value="592" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/circular_array_loop_457.java</url>
+          <line>21</line>
+          <option name="timeStamp" value="593" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/circular_array_loop_457.java</url>
+          <line>22</line>
+          <option name="timeStamp" value="594" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/circular_array_loop_457.java</url>
+          <line>23</line>
+          <option name="timeStamp" value="595" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/circular_array_loop_457.java</url>
+          <line>27</line>
+          <option name="timeStamp" value="596" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/longest_uncommon_subsequence_ii_522.java</url>
+          <line>45</line>
+          <option name="timeStamp" value="603" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/twopointers/longest_uncommon_subsequence_ii_522.java</url>
+          <line>43</line>
+          <option name="timeStamp" value="604" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

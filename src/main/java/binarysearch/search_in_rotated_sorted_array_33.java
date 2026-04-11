@@ -25,7 +25,7 @@ public class search_in_rotated_sorted_array_33 {
     }
 
     public static void main(String[] args){
-        int[] input = {1,2,3};
+        int[] input = {3,4,5,6,0,1,2,3};
         int result = search(input, 2);
         System.out.println(result);
     }
